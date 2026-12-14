@@ -1,0 +1,6 @@
+## Interface: 11200
+## Title: OctoMobHeals
+## Notes: Click-to-heal health bars for nearby friendly NPCs. Type /omh.
+## Version: 1.4.2
+## SavedVariablesPerCharacter: OctoMobHealsDB
+OctoMobHeals.lua
